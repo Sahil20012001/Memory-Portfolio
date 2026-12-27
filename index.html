@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101313">
+  <meta name="description" content="Sahil — Memory Layout Design Engineer specializing in custom SRAM and DRAM layout at TSMC 7nm.">
+  <title>Sahil | Memory Layout Design Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sahil home"><span class="brand-mark">S</span><span>SAHIL<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#expertise">Expertise</a>
+      <a class="nav-link" href="#work">Projects</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-cta" href="Sahil.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> MEMORY LAYOUT DESIGN ENGINEER <span class="eyebrow-line"></span></p>
+        <h1>Designing the<br>details behind<br><em>memory.</em></h1>
+        <p class="hero-description">I’m Sahil, a layout design engineer focused on full-custom analog and memory design. I turn complex memory blocks into clean, reliable layouts at the 7nm node.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#about">A little about me <span>↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract diagram inspired by memory cell layout">
+        <div class="art-label label-top">CELL / 6T SRAM</div>
+        <div class="chip-frame"><img src="assets/vlsi-hero.svg" alt="Illustration of a VLSI chip with a highlighted SRAM bitcell and routed signal traces"></div>
+        <div class="art-label label-bottom">TSMC · 7NM <span>●</span> CUSTOM LAYOUT</div>
+        <span class="art-index">01 — 03</span>
+      </div>
+      <a class="scroll-cue" href="#expertise"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      <div class="hero-side">ANALOG / MEMORY / PHYSICAL DESIGN</div>
+    </section>
+
+    <section class="metrics section-wrap" aria-label="Experience overview">
+      <div class="metric"><strong>02<span>+</span></strong><span>YEARS EXPERIENCE</span></div>
+      <div class="metric"><strong>7 / 22<span>nm</span></strong><span>TSMC / GLOBALFOUNDRIES</span></div>
+      <div class="metric"><strong>03</strong><span>FEATURED PROJECTS</span></div>
+      <div class="metric metric-note"><span class="mini-grid">▦</span><span>LAYOUT FROM<br>DEVICE TO ARRAY</span></div>
+    </section>
+
+    <section class="section-wrap expertise section-block" id="expertise">
+      <div class="section-heading"><div><p class="eyebrow">01 / WHAT I DO</p><h2>Engineering with<br><em>precision.</em></h2></div><p class="section-intro">From device-level placement to full memory-array integration, I work across the layout details that make silicon dependable.</p></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><span class="card-number">01</span><div class="line-icon icon-layout"><i></i><i></i><i></i><i></i></div><h3>Custom memory layout</h3><p>Full-custom analog and memory layouts, including 6T SRAM bitcells, 1T1C DRAM concepts, and peripheral blocks.</p><div class="tags"><span>SRAM</span><span>DRAM</span><span>ANALOG</span></div></article>
+        <article class="expertise-card"><span class="card-number">02</span><div class="line-icon icon-route"><i></i><i></i><i></i></div><h3>Floorplan &amp; routing</h3><p>Hierarchical floorplanning, device placement, block-level routing, and structured memory array integration.</p><div class="tags"><span>FLOORPLAN</span><span>ROUTING</span></div></article>
+        <article class="expertise-card"><span class="card-number">03</span><div class="line-icon icon-match"><i></i><i></i><i></i><i></i></div><h3>Matching &amp; reliability</h3><p>Common-centroid and interdigitated placement, dummy insertion, guard rings, and latch-up prevention.</p><div class="tags"><span>MATCHING</span><span>GUARD RINGS</span></div></article>
+        <article class="expertise-card"><span class="card-number">04</span><div class="line-icon icon-verify"><i></i><i></i><i></i></div><h3>Physical verification</h3><p>DRC, LVS, ERC, and antenna checks with focused layout debugging and manufacturability in mind.</p><div class="tags"><span>DRC / LVS</span><span>ICV</span><span>CALIBRE</span></div></article>
+      </div>
+      <div class="tool-strip"><span>TECH NODES</span><b>TSMC 7nm</b><b>GlobalFoundries 22nm</b><span>TOOLS &amp; ENVIRONMENT</span><b>Synopsys Custom Compiler</b><b>Synopsys ICV</b><b>Cadence Virtuoso</b><b>Calibre</b><b>Linux / Unix</b></div>
+    </section>
+
+    <section class="work section-block" id="work"><div class="section-wrap"><div class="section-heading"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Memory, built<br><em>from the cell up.</em></h2></div><p class="section-intro">Three stages of the memory design journey: bitcell, peripheral circuitry, and array-level integration.</p></div>
+      <div class="project-list">
+        <article class="project"><div class="project-visual visual-one"><span class="visual-caption">CELL DESIGN / 001</span><img src="assets/sram-bitcell.svg" alt="VLSI layout illustration of a 6T SRAM bitcell with wordline, bitline, and complementary bitline routing"><span class="visual-corner">SRAM<br>BITCELL</span></div><div class="project-content"><div class="project-meta"><span>01 — MEMORY CELL</span><span>TSMC 7NM</span></div><h3>Custom Memory Architecture<br>&amp; Peripheral Layout</h3><p>Designed and verified a 6T SRAM bitcell schematic and layout, then developed row decoder, column multiplexer, and bitcell array layouts with optimized wordline and bitline routing.</p><ul><li>DRC and LVS clean implementation</li><li>Power distribution, tap cells, guard rings, and well connections</li><li>Area optimization through fingering, diffusion sharing, and abutment</li></ul><div class="project-tools">CADENCE VIRTUOSO <span>·</span> SRAM <span>·</span> LAYOUT</div></div></article>
+        <article class="project project-reverse"><div class="project-visual visual-two"><span class="visual-caption">PERIPHERAL / 002</span><img src="assets/peripheral-layout.svg" alt="VLSI floorplan diagram connecting pre-decoder, row decoder, memory array, and peripheral blocks"><span class="visual-corner">PHYSICAL<br>VERIFY</span></div><div class="project-content"><div class="project-meta"><span>02 — PERIPHERAL DESIGN</span><span>TSMC 7NM</span></div><h3>Memory Peripheral Layout<br>&amp; Physical Verification</h3><p>Designed memory peripheral blocks including pre-decoder, row decoder, write driver, output buffer, and column MUX. Verified the layout and resolved physical design violations.</p><ul><li>DRC, LVS, and ERC verification using Synopsys ICV</li><li>Resolved spacing, enclosure, antenna, and density violations</li><li>Reduced routing congestion, parasitic resistance, and IR drop</li></ul><div class="project-tools">SYNOPSYS ICV <span>·</span> CALIBRE <span>·</span> VERIFICATION</div></div></article>
+        <article class="project"><div class="project-visual visual-three"><span class="visual-caption">ARRAY INTEGRATION / 003</span><img src="assets/sram-array.svg" alt="VLSI memory array illustration with repeated SRAM cells, horizontal wordlines, vertical bitlines, and power rails"><span class="visual-corner">SRAM<br>ARRAY</span></div><div class="project-content"><div class="project-meta"><span>03 — SYSTEM INTEGRATION</span><span>TSMC 7NM</span></div><h3>SRAM Memory<br>Array Integration</h3><p>Integrated bitcell arrays, row decoder, column multiplexer, and peripheral circuitry into a structured SRAM memory array with routed wordlines, bitlines, and global power rails.</p><ul><li>Applied memory layout guidelines to full array routing</li><li>Studied banking, center decode, butterfly architecture, and address flow</li><li>Verified complete memory integration with clean physical checks</li></ul><div class="project-tools">CALIBRE <span>·</span> ARRAY LAYOUT <span>·</span> INTEGRATION</div></div></article>
+      </div>
+    </div></section>
+
+    <section class="about section-wrap section-block" id="about"><div class="about-card"><div class="about-graphic"><div class="portrait-grid"><img src="assets/sahil-portrait.jpeg" alt="Portrait of Sahil"><span class="portrait-status"><i></i> SAHIL / VLSI</span></div><p>BUILT ON<br>CURIOSITY<span>_</span></p><div class="about-graphic-foot">DEVICE LEVEL ↗ SYSTEM LEVEL</div></div><div class="about-copy"><p class="eyebrow">03 / A LITTLE ABOUT ME</p><h2>Hi, I am Sahil<span class="brand-dot">.</span></h2><p class="about-lead">A memory layout design engineer with two years of experience bringing custom memory blocks to life.</p><p class="about-text">My work spans full-custom analog and memory layout, physical verification, and integration at TSMC 7nm. I enjoy the problem-solving behind a clean layout: balancing matching, routing, power integrity, and design rules while keeping the bigger architecture in view.</p><p class="about-text">I build on a foundation in CMOS and MOSFET fundamentals, short-channel effects, and memory architectures including SRAM and DRAM. I’m comfortable working in Linux and Unix environments and keep learning through every design challenge.</p><div class="education"><span class="education-icon">◇</span><div><small>EDUCATION</small><strong>Bachelor of Engineering</strong><span>Institute of Technology &amp; Management, Gorakhpur · 2024</span></div><b>70%</b></div><a class="button button-outline" href="Sahil.pdf" download>Download resume <span>↓</span></a></div></div></section>
+
+    <section class="contact"><div class="section-wrap contact-inner"><div><p class="eyebrow">04 / LET’S CONNECT</p><h2>Have a design<br>challenge in mind<span>?</span></h2><p>For professional inquiries, please reach out through your preferred channel.</p></div><a class="contact-link" href="Sahil.pdf" download><span>VIEW MY RESUME</span><b>↗</b></a></div></section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SAHIL<span class="brand-dot">.</span></span></a><span>MEMORY LAYOUT DESIGN ENGINEER</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> SAHIL</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
